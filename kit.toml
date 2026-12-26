@@ -1,0 +1,8 @@
+title = "Naming"
+about = "A new session gets a name of two to four words from the first words that name some work. The first one of a folder stays `main`, and a name that you give stays."
+
+[settings.nameless]
+title = "Names that count as none"
+type = "text"
+default = 'main\d+'
+about = 'A regular expression: a session whose name fits it gets a better one. With `main\d+` the first one of a folder stays `main`'
