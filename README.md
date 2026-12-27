@@ -8,4 +8,4 @@ To begin, type `/install uael/furb-naming`.
 - A greeting or a test names no work: the session waits for words that do.
 - Agents that another agent began have the name that it gave them.
 
-`nameless` under `[kits.naming]` says which names count as none, `'main\d+'` where you say nothing: with `'main\d*'` the first session of a folder gets a name too. `/kits naming` turns the kit off.
+`nameless` under `[kits.naming]` says which names count as none, `'main\d+'` where you say nothing: with `'main\d*'` the first session of a folder gets a name too. `/kits naming` shows the kit, and a press there turns it off.
