@@ -2,6 +2,8 @@
 
 Names the first session of a folder after its work too, once you turn that on. Furb names each further one by itself.
 
+<img src="window.webp" width="760" alt="The first row calls the session Vouchers in the cart, after its first message.">
+
 It's a kit for [furb](https://github.com/uael/furb). In a session, type:
 
 ```
